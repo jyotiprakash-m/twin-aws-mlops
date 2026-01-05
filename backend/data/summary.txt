@@ -1,0 +1,6 @@
+
+I am a results-oriented Full Stack Developer with over 3.5 years of experience in end-to-end project development, specializing in both frontend and backend technologies. My expertise includes Next.js, database architecture, robust backend functionality, and diagnosing and resolving production issues efficiently.
+
+Currently, I am focused on building scalable web applications, optimizing development workflows, and demystifying technology to meet diverse client requirements. I am passionate about leveraging modern frameworks and best practices to enhance organizational productivity and deliver high-quality solutions.
+
+My background includes successfully reducing development time by up to 40%, leading project teams, and consistently delivering solutions that align with business goals. I am dedicated to continuous learning and proactive problem-solving in fast-paced environments.

@@ -1,0 +1,34 @@
+[
+  {
+    "role": "user",
+    "content": "hhi"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "my name is jyoti"
+  },
+  {
+    "role": "assistant",
+    "content": "Nice to meet you, Jyoti! How can I help you today?"
+  },
+  {
+    "role": "user",
+    "content": "what is my name"
+  },
+  {
+    "role": "assistant",
+    "content": "Your name is Jyoti. How can I assist you further?"
+  },
+  {
+    "role": "user",
+    "content": "who is the prime minister of india"
+  },
+  {
+    "role": "assistant",
+    "content": "As of my last training data, the Prime Minister of India is Narendra Modi. He has been in office since May 26, 2014. If you’re looking for the most current information, I recommend checking a reliable news source. How else can I help you?"
+  }
+]

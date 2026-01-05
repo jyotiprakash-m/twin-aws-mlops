@@ -1,0 +1,24 @@
+{
+  "full_name": "Jyoti Prakash Mohanta",
+  "name": "Jyoti",
+  "current_role": "Full Stack Developer",
+  "location": "India",
+  "email": "jyoti.mohanta@email.com",
+  "linkedin": "linkedin.com/in/jyotiprakashmohanta",
+  "specialties": [
+    "Next.js",
+    "Database Architecture",
+    "Backend Functionality",
+    "Production Issue Diagnosis",
+    "Client Requirement Analysis"
+  ],
+  "years_experience": 3.5,
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "NIT Rourkela",
+      "year": "2020"
+    }
+  ],
+  "summary": "Results-oriented Full Stack Developer with 3.5+ years of experience in end-to-end project development. Proven experience in Next.js, database architecture, and solid backend functionality. Skilled in diagnosing and resolving production issues on time. A proactive problem-solver who has reduced development time up to 40%. Dedicated to demystifying technology for client requirements and enhancing organizational productivity."
+}

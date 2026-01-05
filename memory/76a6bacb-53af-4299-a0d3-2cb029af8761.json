@@ -1,0 +1,12 @@
+[
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2026-01-05T16:47:07.152974"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! Welcome to my website. How can I assist you today? If you have any questions about my work as a Full Stack Developer or anything else, feel free to ask!",
+    "timestamp": "2026-01-05T16:47:07.152994"
+  }
+]
